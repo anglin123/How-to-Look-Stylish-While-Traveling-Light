@@ -1,0 +1,14 @@
+{
+  "name": "how-to-look-stylish-while-traveling-light",
+  "version": "1.0.0",
+  "description": "Premium cinematic 3D fashion and travel lifestyle website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

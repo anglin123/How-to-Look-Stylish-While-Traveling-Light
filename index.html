@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Look Stylish While Traveling Light | Premium Minimalist Travel Fashion Guide</title>
+  
+  <!-- SEO Optimization Meta Tags -->
+  <meta name="description" content="Master the art of minimalist travel fashion. Learn how to build a premium travel capsule wardrobe, pack light, style versatile outfits, and look elegant on every journey without checking bags.">
+  <meta name="keywords" content="travel fashion tips, stylish travel outfits, travel capsule wardrobe, pack light travel, minimalist packing, airport outfits, travel style guide, budget travel fashion, luxury travel guide">
+  <meta name="author" content="Lustre Editorial Board">
+  
+  <!-- Open Graph Social Sharing -->
+  <meta property="og:title" content="How to Look Stylish While Traveling Light | The Luxury Travel Styling Guide">
+  <meta property="og:description" content="Pack less, wear better, travel smarter. Discover the ultimate blueprint for a chic, high-end travel capsule wardrobe, destination checklists, and 3D outfit combinations.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts: Editorial Serif and Clean Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="loader-circle">
+        <div class="loader-inner-circle"></div>
+      </div>
+      <div class="loader-percentage" id="loader-percent">0%</div>
+      <div class="loader-text">Dressing the Suitcase...</div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <i data-lucide="sparkles"></i>
+        <span>LUSTRE<span>STYLE</span></span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#intro">Philosophy</a></li>
+          <li><a href="#chapters">Chapters</a></li>
+          <li><a href="#wardrobe-builder">Wardrobe Tool</a></li>
+          <li><a href="#calculator">Calculator</a></li>
+          <li><a href="#ai-stylist">AI Stylist</a></li>
+          <li><a href="#gallery">Lookbook</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Direct anchor to Wardrobe Builder -->
+        <a href="#wardrobe-builder" class="btn-nav-action">
+          <i data-lucide="shirt"></i>
+          <span>Outfit Builder</span>
+        </a>
+        <!-- Theme Toggle -->
+        <button onclick="toggleTheme()" class="theme-toggle-btn" title="Toggle Dark/Light Mode">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <!-- Mobile menu toggle -->
+        <button class="menu-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Reading Progress Bar -->
+    <div class="progress-bar-container">
+      <div id="reading-progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <!-- WebGL Three.js Canvas Backdrop -->
+    <canvas id="three-canvas"></canvas>
+    
+    <div class="hero-glow-overlay"></div>
+    
+    <div class="hero-content-container">
+      <div class="hero-badge">
+        <i data-lucide="gem"></i>
+        <span>The 2026 Luxury Editorial Guide</span>
+      </div>
+      <h1 class="hero-title">How to Look Stylish <br>While <span class="gold-gradient-text">Traveling Light</span></h1>
+      <p class="hero-tagline">"The secret isn't packing more clothes. It's packing the right ones."</p>
+      <p class="hero-description">Pack less, wear better, and travel smarter. Unpack a premium guide to travel capsule wardrobes, accessory styling, airport outfits, and smart packing checklists.</p>
+      
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('intro').scrollIntoView({ behavior: 'smooth' });">
+          <span>Start Reading</span>
+          <i data-lucide="arrow-down-right"></i>
+        </button>
+        <a href="#wardrobe-builder" class="btn-secondary">
+          <span>Wardrobe Generator</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating Fashion HUD Cards -->
+    <div class="floating-hud hud-card-1">
+      <div class="hud-icon"><i data-lucide="sparkles"></i></div>
+      <div class="hud-info">
+        <span class="hud-label">Capsule Item</span>
+        <span class="hud-val">Silk Slip Dress</span>
+      </div>
+    </div>
+    <div class="floating-hud hud-card-2">
+      <div class="hud-icon"><i data-lucide="pocket"></i></div>
+      <div class="hud-info">
+        <span class="hud-label">Essential Accessory</span>
+        <span class="hud-val">Gold Hoop Earrings</span>
+      </div>
+    </div>
+    <div class="floating-hud hud-card-3">
+      <div class="hud-icon"><i data-lucide="compass"></i></div>
+      <div class="hud-info">
+        <span class="hud-label">Airport Vibe</span>
+        <span class="hud-val">Linen Blazer &amp; Flats</span>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll to Unpack</span>
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Sponsorship / AdSense Header Banner -->
+  <div class="adsense-banner adsense-header">
+    <div class="adsense-label">Advertisement</div>
+    <div class="adsense-slot">
+      <span>Featured Boutique: Elevate your travels with <strong>Lustre Silk Capsule Wardrobes</strong>. Code <em>TRAVEL20</em> for 20% off.</span>
+    </div>
+  </div>
+
+  <!-- Introduction Section -->
+  <section id="intro" class="main-section intro-section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-main-text">
+          <span class="section-tag">Philosophy</span>
+          <h2 class="section-title serif-text">The Art of Minimal Luxury</h2>
+          <p class="section-subtitle lead">Why carrying less weight is the ultimate declaration of personal style.</p>
+          <p>We have all stood at the baggage carousel, watching a sea of bloated, overstuffed black nylon suitcases circle endlessly, feeling a sense of impending weight. The traveler who struggles with heavy bags is rarely the most elegant. Overpacking is born of fear—fear of not having enough, fear of being caught unprepared, or fear of repeating outfits. But style is not about quantity; it is about editing. The chicest travelers glide through terminals with nothing but a sleek carry-on, confident that every single piece they carry works in absolute harmony with the next.</p>
+          <p>For the modern design-conscious explorer, packing is a creative challenge. How do you maintain an editorial, Pinterest-worthy look on a student budget or during a multi-week expedition? How do you coordinate footwear, navigate changing climates, and pack delicate fabrics without looking wrinkled? The answer lies in the **Travel Capsule Wardrobe**—a system of beautiful, high-quality, lightweight pieces styled deliberately to create dozens of unique outfits.</p>
+          
+          <div class="quote-box">
+            <p>"Simplicity is the keynote of all true elegance. When you travel light, you travel with a sense of freedom, flexibility, and absolute poise."</p>
+            <cite>— Lustre Style Director</cite>
+          </div>
+          
+          <p>This comprehensive style guide breaks down the methods, checklists, and accessories needed to travel light without sacrificing glamour. From airport security chic to beachside sunset dinners, we provide you with a masterclass in modern travel elegance.</p>
+        </div>
+        
+        <div class="intro-side-panel">
+          <div class="stats-card">
+            <h3>The Style Index</h3>
+            <div class="stat-item">
+              <span class="stat-num">80%</span>
+              <span class="stat-label">Of clothes packed in standard check-in luggage go unworn during trips</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">7 kg</span>
+              <span class="stat-label">Standard maximum limit for overhead cabin bags globally</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">24+</span>
+              <span class="stat-label">Stunning outfits created from just 10 capsule clothing items</span>
+            </div>
+          </div>
+          
+          <!-- AdSense Sidebar Banner -->
+          <div class="adsense-sidebar">
+            <div class="adsense-label">Advertisement</div>
+            <div class="adsense-slot">
+              <strong>AURA JEWELRY</strong>
+              <p>Handcrafted, travel-ready gold stackers that never tarnish.</p>
+              <a href="#" class="ads-link">Shop Collection &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Content Chapters -->
+  <section id="chapters" class="main-section bg-sand-soft">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">The Handbook</span>
+        <h2 class="section-title serif-text">10 Chapters of Travel Chic</h2>
+        <p class="section-subtitle">A deep dive into the philosophy, strategies, lists, and secrets of stylish packing.</p>
+      </div>
+
+      <!-- CHAPTER 1: WHY MOST TRAVELERS OVERPACK -->
+      <div class="chapter-block" id="chapter-1">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 1 / Psychology</span>
+            <h3 class="chapter-title serif-text">Why Most Travelers Overpack</h3>
+            <div class="chapter-text">
+              <p>Overpacking is rarely about the clothes themselves; it is a psychological response to the anxiety of the unknown. We pack for hypothetical versions of ourselves that only exist in our imaginations—the version of us that suddenly goes running in a foreign city at 6 AM, or the version that gets invited to an impromptu black-tie gala. This "just in case" mentality is the primary driver of heavy, unmanageable luggage.</p>
+              <p>In the age of social media, pressure to present a different, highly curated look for every Instagram post has only intensified this habit. The result is a cycle of baggage fees, taxi struggles, and wrinkled garments. True style comes from a refined sense of self-assurance—knowing that a classic, well-fitted linen shirt can be styled five different ways and look infinitely more chic than five cheap, separate outfits.</p>
+            </div>
+            
+            <!-- Interactive Quiz -->
+            <div class="quiz-box">
+              <h4 class="serif-text"><i data-lucide="help-circle"></i> Interactive Overpacking Quiz</h4>
+              <p id="quiz-question">Are you an overpacker? Take our quick diagnostic to find out.</p>
+              <div id="quiz-options" class="quiz-options-container">
+                <!-- Dynamically generated in app.js -->
+              </div>
+              <div id="quiz-result" class="quiz-result-box hidden"></div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <!-- Luggage Comparison Visual -->
+            <div class="luggage-comparison-card">
+              <h4 class="serif-text text-center">Baggage Friction Index</h4>
+              <div class="comparison-bar-group">
+                <div class="comparison-bar-label">
+                  <span>Overstuffed Suitcase (20kg+)</span>
+                  <span class="friction-high">High Friction</span>
+                </div>
+                <div class="comparison-bar-outer">
+                  <div class="comparison-bar-inner friction-high-bg" style="width: 95%;">95% Stress</div>
+                </div>
+                <p class="comparison-details">Excess fees, taxi-only transits, stairs strain, unpacking clutter.</p>
+              </div>
+              
+              <div class="comparison-bar-group">
+                <div class="comparison-bar-label">
+                  <span>Minimalist Carry-On (7kg)</span>
+                  <span class="friction-low">Low Friction</span>
+                </div>
+                <div class="comparison-bar-outer">
+                  <div class="comparison-bar-inner friction-low-bg" style="width: 15%;">15% Stress</div>
+                </div>
+                <p class="comparison-details">Bypass check-in, walk to hotel, fit in any train rack, easy wardrobe visibility.</p>
+              </div>
+              
+              <div class="style-tip-box">
+                <h5><i data-lucide="lightbulb"></i> The Golden Rule</h5>
+                <p>"Before leaving, lay out all your clothes and money. Take half the clothes and twice the money."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 2: BUILDING A TRAVEL CAPSULE WARDROBE -->
+      <div class="chapter-block" id="chapter-2">
+        <div class="chapter-grid reverse">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 2 / The Blueprint</span>
+            <h3 class="chapter-title serif-text">Building a Travel Capsule Wardrobe</h3>
+            <div class="chapter-text">
+              <p>The foundation of traveling light is a carefully curated capsule wardrobe. A capsule wardrobe is a collection of essential clothing items that do not go out of style, can be easily combined with others, and are suitable for the destination's climate and activities.</p>
+              <p>The core rules of a travel capsule are:
+                <br><strong>1. A cohesive color palette:</strong> Stick to neutral base colors (black, navy, cream, white) with one or two accent colors (soft gold, warm brown, or sand). This ensures every top matches every bottom.
+                <br><strong>2. High-quality fabrics:</strong> Choose breathable, wrinkle-resistant materials like silk, linen-blends, merino wool, and lightweight knits.
+                <br><strong>3. Multi-purpose styling:</strong> Every item must serve at least three distinct outfits. If a top only works with one specific skirt, it stays home.
+              </p>
+            </div>
+            
+            <!-- Quick Capsule Visual Builder -->
+            <div class="capsule-mini-builder">
+              <h4 class="serif-text"><i data-lucide="combine"></i> Multi-use Combination Rule</h4>
+              <div class="builder-preview-row">
+                <div class="builder-item-preview">
+                  <i data-lucide="shirt"></i>
+                  <span>Linen Shirt</span>
+                </div>
+                <span class="math-operator">+</span>
+                <div class="builder-item-preview">
+                  <i data-lucide="scissors"></i>
+                  <span>Silk Slip Dress</span>
+                </div>
+                <span class="math-operator">=</span>
+                <div class="builder-combo-badge">
+                  <span>Chic Layered Look</span>
+                </div>
+              </div>
+              <p class="builder-mini-desc">Tie the linen shirt over the slip dress at the waist to transform it into a casual day skirt-and-top outfit. Unbutton it for a beach cover-up, or wear the slip dress alone with gold earrings for formal dinners.</p>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <div class="rule-card-54321">
+              <h4 class="serif-text text-center">The 5-4-3-2-1 Packing Rule</h4>
+              <div class="rule-grid">
+                <div class="rule-cell">
+                  <span class="rule-num">5</span>
+                  <span class="rule-label">Tops</span>
+                </div>
+                <div class="rule-cell">
+                  <span class="rule-num">4</span>
+                  <span class="rule-label">Bottoms</span>
+                </div>
+                <div class="rule-cell">
+                  <span class="rule-num">3</span>
+                  <span class="rule-label">Shoes &amp; Dresses</span>
+                </div>
+                <div class="rule-cell">
+                  <span class="rule-num">2</span>
+                  <span class="rule-label">Bags &amp; Swim</span>
+                </div>
+                <div class="rule-cell">
+                  <span class="rule-num">1</span>
+                  <span class="rule-label">Jacket &amp; Hat</span>
+                </div>
+              </div>
+              <p class="rule-total-text text-center">Produces over <strong>30 distinct outfit combinations</strong>!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 3: THE ESSENTIAL TRAVEL CLOTHING LIST -->
+      <div class="chapter-block" id="chapter-3">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 3 / The Checklist</span>
+            <h3 class="chapter-title serif-text">The Essential Travel Clothing List</h3>
+            <div class="chapter-text">
+              <p>Choosing the specific garments for your list requires careful consideration of weight, utility, and elegance. You want pieces that can layer easily for colder flights or evening breezes, but remain breathable during hot days.</p>
+              
+              <!-- Tabs for Clothing List -->
+              <div class="clothing-tabs">
+                <div class="clothing-tab-btns">
+                  <button class="c-tab-btn active" onclick="switchClothingTab(this, 'tops')">Tops</button>
+                  <button class="c-tab-btn" onclick="switchClothingTab(this, 'bottoms')">Bottoms</button>
+                  <button class="c-tab-btn" onclick="switchClothingTab(this, 'outerwear')">Outerwear</button>
+                  <button class="c-tab-btn" onclick="switchClothingTab(this, 'shoes')">Shoes</button>
+                </div>
+                
+                <div class="clothing-tab-content active" id="c-tab-tops">
+                  <table class="clothing-table">
+                    <thead>
+                      <tr>
+                        <th>Item</th>
+                        <th>Preferred Fabric</th>
+                        <th>Style Tip</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Basic Tees (x2)</td>
+                        <td>Pima Cotton or Modal</td>
+                        <td>Pack one white, one black. Fits under blazers, cardigans, or worn alone.</td>
+                      </tr>
+                      <tr>
+                        <td>Linen Button-down</td>
+                        <td>100% Belgian Linen</td>
+                        <td>Oversized fit. Wear open over tank tops, tucked into trousers, or as a beach cover-up.</td>
+                      </tr>
+                      <tr>
+                        <td>Satin Silk Camisole</td>
+                        <td>Mulberry Silk</td>
+                        <td>Adds instant luxury. Takes zero space, dries in minutes, perfect for evening transition.</td>
+                      </tr>
+                      <tr>
+                        <td>Ribbed Tank Top</td>
+                        <td>Organic Cotton Rib</td>
+                        <td>Sturdy texture that holds shape. High necklines look more formal and editorial.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                
+                <div class="clothing-tab-content" id="c-tab-bottoms">
+                  <table class="clothing-table">
+                    <thead>
+                      <tr>
+                        <th>Item</th>
+                        <th>Preferred Fabric</th>
+                        <th>Style Tip</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Wide-leg Trousers</td>
+                        <td>Linen/Tencel Blend</td>
+                        <td>Extremely comfortable for flights. Elastic backs provide comfort during travel days.</td>
+                      </tr>
+                      <tr>
+                        <td>Tailored Shorts</td>
+                        <td>Cotton Canvas</td>
+                        <td>Avoid denim cutoff shorts; tailored linen or cotton shorts look much more polished.</td>
+                      </tr>
+                      <tr>
+                        <td>Midi Skirt</td>
+                        <td>Satin or Crepe</td>
+                        <td>Bias-cut. Moves beautifully, can be worn with sneakers by day and heels by night.</td>
+                      </tr>
+                      <tr>
+                        <td>Classic Straight Jeans</td>
+                        <td>100% Cotton Denim</td>
+                        <td>Pack a medium blue or clean black. Sturdy fabric hides dirt and lasts multiple wears.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                
+                <div class="clothing-tab-content" id="c-tab-outerwear">
+                  <table class="clothing-table">
+                    <thead>
+                      <tr>
+                        <th>Item</th>
+                        <th>Preferred Fabric</th>
+                        <th>Style Tip</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Oversized Blazer</td>
+                        <td>Linen (Warm) / Wool (Cold)</td>
+                        <td>Drapes over shoulders. Instantly elevates a basic tee and jeans for airport style.</td>
+                      </tr>
+                      <tr>
+                        <td>Fine-knit Cardigan</td>
+                        <td>Cashmere or Merino Wool</td>
+                        <td>Warmth without bulk. Can be tied over shoulders as an accessory or buttoned up.</td>
+                      </tr>
+                      <tr>
+                        <td>Lightweight Trench</td>
+                        <td>Water-resistant Nylon/Cotton</td>
+                        <td>Chic shield against wind and light rain. Folds small into carry-on pockets.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                
+                <div class="clothing-tab-content" id="c-tab-shoes">
+                  <table class="clothing-table">
+                    <thead>
+                      <tr>
+                        <th>Item</th>
+                        <th>Preferred Fabric</th>
+                        <th>Style Tip</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>White Leather Sneakers</td>
+                        <td>Calfskin Leather</td>
+                        <td>A minimalist profile. Wear with trousers, skirts, or dresses. Keep them clean.</td>
+                      </tr>
+                      <tr>
+                        <td>Pointed-toe Flats</td>
+                        <td>Soft Suede or Leather</td>
+                        <td>Classy silhouette that packs flat as paper. Dresses up any outfit for dinner.</td>
+                      </tr>
+                      <tr>
+                        <td>Leather Sandals</td>
+                        <td>Tan Leather</td>
+                        <td>Minimal straps. Perfect for beach walks, cafes, and hot weather strolls.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <div class="editorial-quote-card">
+              <span class="quote-mark">&ldquo;</span>
+              <p>Footwear is the anchor of your travel wardrobe. If you pack shoes that are uncomfortable or only match one outfit, you have failed the minimalist test. Stick to the rule of three: one for walking, one for dressing up, one for lounging.</p>
+              <span class="quote-author">— Vogue Travel Editor</span>
+            </div>
+            
+            <div class="adsense-inline">
+              <div class="adsense-label">Sponsored Product</div>
+              <div class="adsense-slot-mini">
+                <strong>MARAIS FLATS</strong>
+                <p>Foldable Italian leather flats made specifically for flight cabins.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 4: ACCESSORIES THAT ELEVATE EVERY OUTFIT -->
+      <div class="chapter-block" id="chapter-4">
+        <div class="chapter-grid reverse">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 4 / Details</span>
+            <h3 class="chapter-title serif-text">Accessories That Elevate Every Outfit</h3>
+            <div class="chapter-text">
+              <p>Accessories are the secret weapon of the carry-on traveler. They weigh virtually nothing, take up minimal space, and possess the magical ability to transform a basic outfit into a high-fashion look. A simple white t-shirt and wide-leg trousers can look casual in the morning, but with the addition of a silk scarf, gold earrings, and dark sunglasses, you look like you just stepped off a yacht in Capri.</p>
+              <p>When selecting accessories for travel, focus on versatility and quality:
+                <br>• **Sunglasses:** One pair of classic tortoise-shell or black designer frames.
+                <br>• **Jewelry:** A compact jewelry organizer containing a pair of medium gold hoops, a fine chain necklace, and a statement ring.
+                <br>• **Scarves:** A square silk scarf that can be worn around the neck, tied to a handbag, or used as a hair wrap.
+                <br>• **Hats:** A packable wool fedora or structured straw hat that can be secured to your bag.
+              </p>
+            </div>
+            
+            <!-- Before and After Interactive Widget -->
+            <div class="transformation-widget">
+              <h4 class="serif-text"><i data-lucide="refresh-cw"></i> Before &amp; After Style Transformation</h4>
+              <p>Toggle below to see how adding accessories elevates a basic outfit:</p>
+              <div class="transformation-box">
+                <div class="outfit-image-wrapper">
+                  <div class="outfit-state-card" id="outfit-basic">
+                    <span class="state-badge basic">Basic Outfit</span>
+                    <h5>Ribbed Tank + Wide Linen Pants</h5>
+                    <p class="state-desc">Comfortable, but looks like loungewear or pajama pieces. Lacks definition.</p>
+                  </div>
+                  <div class="outfit-state-card hidden" id="outfit-elevated">
+                    <span class="state-badge elevated">Elevated Style</span>
+                    <h5>Ribbed Tank + Linen Pants + Gold Hoops + Tortoise Sunglasses + Silk Neck Scarf + Tan Belt</h5>
+                    <p class="state-desc">The accessories draw the eye, add layers of visual texture, and define the waist. Ready for a Parisian cafe.</p>
+                  </div>
+                </div>
+                <div class="transformation-control">
+                  <button class="btn-toggle-outfit active" id="btn-show-basic" onclick="toggleOutfitState('basic')">Basic Look</button>
+                  <button class="btn-toggle-outfit" id="btn-show-elevated" onclick="toggleOutfitState('elevated')">Elevated Look</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <div class="accessory-checklist-card">
+              <h4 class="serif-text text-center">The "Elevate" Pack List</h4>
+              <ul class="checklist-items">
+                <li>
+                  <i data-lucide="sunglasses"></i>
+                  <div>
+                    <strong>Classic Cat-eye Sunglasses</strong>
+                    <span>Hides flight fatigue instantly.</span>
+                  </div>
+                </li>
+                <li>
+                  <i data-lucide="pocket"></i>
+                  <div>
+                    <strong>100% Silk Twill Scarf</strong>
+                    <span>Use as a belt, hair tie, or bag wrap.</span>
+                  </div>
+                </li>
+                <li>
+                  <i data-lucide="watch"></i>
+                  <div>
+                    <strong>Gold Dial Watch &amp; Stack rings</strong>
+                    <span>Adds polished metallic structure.</span>
+                  </div>
+                </li>
+                <li>
+                  <i data-lucide="briefcase"></i>
+                  <div>
+                    <strong>Sleek Crossbody Leather Bag</strong>
+                    <span>Keeps hands free and valuables secure close to chest.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 5: AIRPORT OUTFIT GUIDE -->
+      <div class="chapter-block" id="chapter-5">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 5 / Transit</span>
+            <h3 class="chapter-title serif-text">Airport Outfit Guide</h3>
+            <div class="chapter-text">
+              <p>Airport fashion is a delicate balance of thermoregulation, comfort, and aesthetics. Sitting in a cramped cabin for ten hours requires soft, breathable fabrics, but stepping off the plane looking like you just rolled out of bed is a style tragedy. The goal is to create a look that is comfort-first but visually structured.</p>
+              <p>Avoid tight waistbands, stiff denim, or complicated footwear with buckles that delay security lines. Instead, wear your heaviest, bulkiest capsule pieces (like your trench coat, blazer, or leather sneakers) on the plane to save space and weight in your carry-on.</p>
+            </div>
+            
+            <!-- Airport Outfit Interactive Cards -->
+            <div class="airport-lookbook">
+              <h4 class="serif-text"><i data-lucide="plane-takeoff"></i> Interactive Airport Vibe Cards</h4>
+              <div class="lookbook-card-container">
+                <!-- Lookbook cards dynamically managed in app.js -->
+                <div class="lookbook-card" id="airport-look-card">
+                  <span class="look-badge" id="airport-look-badge">Spring/Autumn Transit</span>
+                  <h5 class="serif-text" id="airport-look-title">The Tailored Lounge</h5>
+                  <p class="look-formula" id="airport-look-formula">Tops: Cashmere Crewneck | Bottoms: Knit Wide Trousers | Outerwear: Wool Blazer | Shoes: Leather Sneakers</p>
+                  <p class="look-desc" id="airport-look-desc">Wide-leg knit trousers feel as soft as sweatpants but look tailored. The blazer adds structured shoulders, and sneakers slide off easily during security screening.</p>
+                </div>
+                <div class="lookbook-nav">
+                  <button class="btn-nav-look" onclick="prevAirportLook()"><i data-lucide="chevron-left"></i> Previous</button>
+                  <span id="airport-look-index">1 / 4</span>
+                  <button class="btn-nav-look" onclick="nextAirportLook()">Next <i data-lucide="chevron-right"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <div class="editorial-board-card">
+              <h4 class="serif-text">Transit Styling Rules</h4>
+              <ol class="style-rules-list">
+                <li><strong>Wear the weight:</strong> Your blazer, heavy boots/sneakers, and cardigan should be worn on the plane.</li>
+                <li><strong>No metal policy:</strong> Opt for jewelry that doesn't trigger detectors, or pack them in your carry-on until you pass customs.</li>
+                <li><strong>Compression socks:</strong> Choose stylish nude or charcoal compression socks to prevent swelling on flights.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 6: PACKING FOR DIFFERENT DESTINATIONS -->
+      <div class="chapter-block" id="chapter-6">
+        <div class="chapter-grid reverse">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 6 / Destinations</span>
+            <h3 class="chapter-title serif-text">Packing for Different Destinations</h3>
+            <div class="chapter-text">
+              <p>A successful capsule wardrobe must adjust to the culture and climate of your destination. While a beach vacation calls for light, breezy linen and swimwear, a city exploration in Europe demands polished silhouettes, and a mountain getaway requires technical layering.</p>
+              <p>Select your destination type below to view the dedicated minimalist packing breakdown:</p>
+            </div>
+            
+            <!-- Destination packing tabs -->
+            <div class="dest-packing-box">
+              <div class="dest-tabs">
+                <button class="dest-tab-btn active" onclick="switchDestTab(this, 'beach')">Beach Vibe</button>
+                <button class="dest-tab-btn" onclick="switchDestTab(this, 'city')">City Vibe</button>
+                <button class="dest-tab-btn" onclick="switchDestTab(this, 'mountain')">Mountain Vibe</button>
+                <button class="dest-tab-btn" onclick="switchDestTab(this, 'weekend')">Weekend Vibe</button>
+              </div>
+              <div class="dest-tab-content active" id="dest-beach">
+                <ul class="dest-packing-list">
+                  <li><i data-lucide="check"></i> <strong>2x Linen Shirts:</strong> Breathable sun protection.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Silk Slip Dress:</strong> Transitions from beach cover-up to evening lounge dress.</li>
+                  <li><i data-lucide="check"></i> <strong>2x Premium Swimwear:</strong> Double-duty as bodysuits under shorts.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Straw Hat:</strong> Pack flat or clip to your bag straps.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Leather Sandals:</strong> Water-resistant soles.</li>
+                </ul>
+              </div>
+              <div class="dest-tab-content" id="dest-city">
+                <ul class="dest-packing-list">
+                  <li><i data-lucide="check"></i> <strong>1x Tailored Blazer:</strong> Instantly dresses up basic t-shirts.</li>
+                  <li><i data-lucide="check"></i> <strong>2x Wide-leg Trousers:</strong> High-rise, comfortable for walking and dining.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Trench Coat:</strong> Classic protection against rain and wind.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Leather Sneakers &amp; 1x Pointed Flats:</strong> Complete walking/dining options.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Silk Cami:</strong> Elegant layering piece.</li>
+                </ul>
+              </div>
+              <div class="dest-tab-content" id="dest-mountain">
+                <ul class="dest-packing-list">
+                  <li><i data-lucide="check"></i> <strong>1x Technical Shell Jacket:</strong> Waterproof and windproof layer.</li>
+                  <li><i data-lucide="check"></i> <strong>2x Merino Wool Tees:</strong> Odor-resistant base layers that dry quickly.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Fleece Pullover:</strong> Highly insulating middle layer.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Hiking Trousers &amp; 1x Leggings:</strong> Sturdy and flexible bottoms.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Trail Running Shoes:</strong> Excellent traction for off-road trails.</li>
+                </ul>
+              </div>
+              <div class="dest-tab-content" id="dest-weekend">
+                <ul class="dest-packing-list">
+                  <li><i data-lucide="check"></i> <strong>1x Knit Dress:</strong> One-piece outfit that doesn't wrinkle.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Straight Denim Jeans:</strong> Hardwearing, goes with everything.</li>
+                  <li><i data-lucide="check"></i> <strong>2x Tops:</strong> Mix of basic tee and nice blouse.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Cardigan:</strong> Cozy layer worn on the plane.</li>
+                  <li><i data-lucide="check"></i> <strong>1x Sneakers:</strong> Your single footwear choice.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <!-- AdSense Inline Banner -->
+            <div class="adsense-inline">
+              <div class="adsense-label">Advertisement</div>
+              <div class="adsense-slot-mini">
+                <strong>ROAMING LUGGAGE</strong>
+                <p>Unbreakable polycarbonate spinner cases that glide effortlessly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 7: BEAUTY AND SELF-CARE WHILE TRAVELING -->
+      <div class="chapter-block" id="chapter-7">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 7 / Beauty</span>
+            <h3 class="chapter-title serif-text">Beauty and Self-Care While Traveling</h3>
+            <div class="chapter-text">
+              <p>The cabin air pressure on an airplane acts like a giant dehumidifier, stripping moisture from your skin. Arriving at a destination with puffy eyes, dry patches, and breakout-prone skin is a common travel problem. However, packing your entire beauty cabinet violates TSA liquid limits (max 100ml / 3.4oz containers inside a single quart-sized clear zip bag).</p>
+              <p>The secret is solid formulations. By swapping liquid skincare and makeup for solid sticks, bars, and powder compacts, you save space, avoid leaks, and sail through security.
+                <br>• **Solid Sunscreen:** Broad-spectrum SPF 50 stick.
+                <br>• **Solid Cleansing Balms:** Melt away makeup without wasting liquid volume.
+                <br>• **Multi-use Crayons:** A single rosy cream stick that serves as lipstick, cream blush, and eyeshadow.
+              </p>
+            </div>
+            
+            <!-- Beauty checklist widget -->
+            <div class="beauty-kit-checklist">
+              <h4 class="serif-text"><i data-lucide="sparkles"></i> The TSA-Approved Beauty Kit</h4>
+              <div class="beauty-grid">
+                <div class="beauty-item">
+                  <i data-lucide="check-square" class="checked-icon"></i>
+                  <span>Solid Shampoo &amp; Conditioner Bars</span>
+                </div>
+                <div class="beauty-item">
+                  <i data-lucide="check-square" class="checked-icon"></i>
+                  <span>Decanted Moisturizer (in contact lens cases)</span>
+                </div>
+                <div class="beauty-item">
+                  <i data-lucide="check-square" class="checked-icon"></i>
+                  <span>SPF 50 Solid Sunscreen Stick</span>
+                </div>
+                <div class="beauty-item">
+                  <i data-lucide="check-square" class="checked-icon"></i>
+                  <span>Travel-size Dry Shampoo Spray (50ml)</span>
+                </div>
+                <div class="beauty-item">
+                  <i data-lucide="check-square" class="checked-icon"></i>
+                  <span>Lip &amp; Cheek Cream Multi-Use Tint</span>
+                </div>
+                <div class="beauty-item">
+                  <i data-lucide="check-square" class="checked-icon"></i>
+                  <span>Silk Eye Mask (protects lashes and locks moisture)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <div class="beauty-skincare-card">
+              <h4 class="serif-text text-center">In-Flight Skincare Protocol</h4>
+              <div class="skincare-timeline">
+                <div class="skincare-step">
+                  <div class="step-circle">1</div>
+                  <div class="step-info">
+                    <h5>Board Clean</h5>
+                    <p>Board the plane with zero makeup. Apply a layer of hydrating serum and facial oil.</p>
+                  </div>
+                </div>
+                <div class="skincare-step">
+                  <div class="step-circle">2</div>
+                  <div class="step-info">
+                    <h5>Hydrate In-Flight</h5>
+                    <p>Drink 250ml of water per hour. Apply a thick layer of lip balm and hand cream.</p>
+                  </div>
+                </div>
+                <div class="skincare-step">
+                  <div class="step-circle">3</div>
+                  <div class="step-info">
+                    <h5>Defend &amp; Arrive</h5>
+                    <p>30 minutes before landing, apply SPF 50 sunscreen stick and a dab of lip/cheek tint.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 8: STUDENT BUDGET FASHION TIPS -->
+      <div class="chapter-block" id="chapter-8">
+        <div class="chapter-grid reverse">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 8 / Budget</span>
+            <h3 class="chapter-title serif-text">Student Budget Fashion Tips</h3>
+            <div class="chapter-text">
+              <p>You do not need a luxury budget to look like a luxury traveler. Many students make the mistake of buying a completely new wardrobe of fast-fashion clothes before a trip, which often look cheap, wear out after two washes, and take up excessive space.</p>
+              <p>Instead, invest in a few high-quality, versatile capsule pieces by shopping secondhand or thrifting. Look for premium fabrics like linen, cashmere, and silk in thrift stores—they cost a fraction of the retail price but elevate your look instantly.
+                <br>• **Thrifting Strategy:** Seek out classic trench coats, wool blazers, and silk shirts.
+                <br>• **DIY Upgrades:** Replace plastic buttons on cheap shirts with pearl or metal buttons to make them look designer.
+                <br>• **Multi-wear:** Rent statement dresses at the destination rather than packing heavy evening wear.
+              </p>
+            </div>
+            
+            <!-- Cost Breakdown Table -->
+            <div class="budget-breakdown">
+              <h4 class="serif-text"><i data-lucide="dollar-sign"></i> Fast Fashion vs. Thrifted Capsule Cost</h4>
+              <table class="budget-table">
+                <thead>
+                  <tr>
+                    <th>Item Type</th>
+                    <th>Cheap Polyester (Fast Fashion)</th>
+                    <th>Premium Silk/Linen (Thrifted)</th>
+                    <th>Visual Impact</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Tops</td>
+                    <td>$25 (Wrinkles, hot synthetic)</td>
+                    <td>$12 (Vintage Silk, stays crisp)</td>
+                    <td>Thrifted looks editorial</td>
+                  </tr>
+                  <tr>
+                    <td>Outerwear</td>
+                    <td>$60 (Thin structure, synthetic)</td>
+                    <td>$30 (Vintage Wool Blazer, structured)</td>
+                    <td>Thrifted adds structure</td>
+                  </tr>
+                  <tr>
+                    <td>Trousers</td>
+                    <td>$40 (Static cling, poor drape)</td>
+                    <td>$15 (Vintage Linen, fluid drape)</td>
+                    <td>Thrifted hangs beautifully</td>
+                  </tr>
+                  <tr class="total-row">
+                    <td>Total Cost</td>
+                    <td>$125 (Low durability)</td>
+                    <td>$57 (High elegance)</td>
+                    <td>Save money &amp; look chicer</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <!-- AdSense Sidebar Banner -->
+            <div class="adsense-sidebar">
+              <div class="adsense-label">Advertisement</div>
+              <div class="adsense-slot">
+                <strong>THRIFTLY TRAVEL</strong>
+                <p>Find premium vintage cashmere and silk pieces for your next trip.</p>
+                <a href="#" class="ads-link">Browse App &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 9: OUTFIT INSPIRATION GALLERY -->
+      <div class="chapter-block" id="chapter-9">
+        <div class="chapter-grid">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 9 / Lookbook</span>
+            <h3 class="chapter-title serif-text">Outfit Inspiration Gallery</h3>
+            <div class="chapter-text">
+              <p>Below is a curated lookbook showing how a 10-item capsule wardrobe transitions seamlessly across five distinct travel scenarios. Click on any category below or browse the fullscreen gallery at the bottom to discover styling options.</p>
+            </div>
+            
+            <!-- Outfit Categories Showcase -->
+            <div class="outfit-categories-showcase">
+              <div class="category-cards-grid">
+                <div class="category-card" onclick="openGalleryCategory('airport')">
+                  <div class="card-icon"><i data-lucide="plane"></i></div>
+                  <h5>Airport Looks</h5>
+                  <p>Comfortable knits, blazers, and sneakers designed for transit.</p>
+                </div>
+                <div class="category-card" onclick="openGalleryCategory('cafe')">
+                  <div class="card-icon"><i data-lucide="coffee"></i></div>
+                  <h5>Café Outfits</h5>
+                  <p>Wide-leg trousers, silk shirts, and pointed flats for morning strolls.</p>
+                </div>
+                <div class="category-card" onclick="openGalleryCategory('beach')">
+                  <div class="card-icon"><i data-lucide="palmtree"></i></div>
+                  <h5>Beach Outfits</h5>
+                  <p>Linen button-downs, slide sandals, and silk slip dresses.</p>
+                </div>
+                <div class="category-card" onclick="openGalleryCategory('city')">
+                  <div class="card-icon"><i data-lucide="map-pin"></i></div>
+                  <h5>City Exploration</h5>
+                  <p>Classic denim, trench coats, cross-body bags, and walking sneakers.</p>
+                </div>
+                <div class="category-card" onclick="openGalleryCategory('evening')">
+                  <div class="card-icon"><i data-lucide="glass-water"></i></div>
+                  <h5>Evening Travel</h5>
+                  <p>Slip dresses layered with blazers and elevated with gold jewelry.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <div class="editorial-board-card">
+              <h4 class="serif-text">Lookbook Quick Tip</h4>
+              <p>Always take a photo of your planned outfit combinations on your phone before packing. This provides a quick visual menu during your trip and prevents the "I have nothing to wear" panic.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHAPTER 10: PACKING LIKE A PRO -->
+      <div class="chapter-block" id="chapter-10">
+        <div class="chapter-grid reverse">
+          <div class="chapter-content">
+            <span class="chapter-badge">Chapter 10 / Technique</span>
+            <h3 class="chapter-title serif-text">Packing Like a Pro</h3>
+            <div class="chapter-text">
+              <p>Even the most edited wardrobe will feel heavy if packed inefficiently. Professional carry-on travelers rely on specific space-saving techniques to compress clothing and organize their suitcases.</p>
+              <p>The core packing rules are:
+                <br>• **Rolling vs. Folding:** Roll soft synthetic garments (tees, leggings, silk) to prevent creases and save volume. Fold structured items (blazers, trousers) along natural seams and place them flat at the bottom.
+                <br>• **Compression Packing Cubes:** Use structured packing cubes to separate tops, bottoms, and undergarments. They compress the air out of clothes, saving up to 40% of suitcase volume.
+                <br>• **Bundle Method:** Wrap garments around a central core (like a socks-stuffed laundry bag) to eliminate folds.
+              </p>
+            </div>
+            
+            <!-- Packing Checklist Tool -->
+            <div class="packing-techniques-checklist">
+              <h4 class="serif-text"><i data-lucide="package"></i> The Space-Saving Blueprint</h4>
+              <div class="blueprint-steps">
+                <div class="blueprint-step">
+                  <span class="step-num">01</span>
+                  <div>
+                    <h5>Stuff the Shoes</h5>
+                    <p>Socks, underwear, and chargers should be stuffed inside your shoes. This protects shoe shapes and utilizes dead space.</p>
+                  </div>
+                </div>
+                <div class="blueprint-step">
+                  <span class="step-num">02</span>
+                  <div>
+                    <h5>Compress the Cubes</h5>
+                    <p>Zip rolled clothes into mesh compression cubes, dividing by clothing category.</p>
+                  </div>
+                </div>
+                <div class="blueprint-step">
+                  <span class="step-num">03</span>
+                  <div>
+                    <h5>Heavy Items Bottom</h5>
+                    <p>Place heavy boots and toiletries at the bottom of the suitcase (near the wheels) to prevent the suitcase from tipping over.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="chapter-media">
+            <!-- Suitcase Layout HUD -->
+            <div class="suitcase-visual-hud">
+              <h4 class="serif-text text-center">Luggage Volume Layout</h4>
+              <div class="suitcase-frame">
+                <div class="suitcase-section shoes-sec">Shoes &amp; Tech (Heavy / Bottom)</div>
+                <div class="suitcase-section cubes-sec">Compression Cubes (Tops/Bottoms)</div>
+                <div class="suitcase-section flat-sec">Blazer &amp; Trench Coat (Flat / Top)</div>
+                <div class="suitcase-section toiletry-sec">Clear Toiletry Bag (Easy Access / Lid)</div>
+              </div>
+              <p class="suitcase-hud-caption text-center">Optimal balance for 35-Liter carry-on backpack.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE CAPSULE WARDROBE TOOL -->
+  <section class="main-section wardrobe-builder-section" id="wardrobe-builder">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">Interactive Generator</span>
+        <h2 class="section-title serif-text">Interactive Capsule Wardrobe Generator</h2>
+        <p class="section-subtitle">Select your style palette and destination to generate custom travel outfits and packing suggestions.</p>
+      </div>
+
+      <div class="wardrobe-wrapper">
+        <div class="wardrobe-grid">
+          <!-- Selection Pane -->
+          <div class="wardrobe-controls-side">
+            <h4 class="serif-text">1. Choose Color Palette</h4>
+            <div class="palette-options">
+              <button class="palette-btn active" onclick="selectPalette('neutral')" style="--p-color-1:#EFECE6; --p-color-2:#C5A880; --p-color-3:#1C1B1A;">
+                <span class="palette-colors"></span>
+                <span>Minimal Luxury (Beige/Gold/Black)</span>
+              </button>
+              <button class="palette-btn" onclick="selectPalette('coastal')" style="--p-color-1:#F6F8F5; --p-color-2:#9AB7D3; --p-color-3:#2C4E65;">
+                <span class="palette-colors"></span>
+                <span>Coastal Chic (Ivory/Blue/Navy)</span>
+              </button>
+              <button class="palette-btn" onclick="selectPalette('terracotta')" style="--p-color-1:#FDF9F2; --p-color-2:#C37B62; --p-color-3:#5D3A2C;">
+                <span class="palette-colors"></span>
+                <span>Warm Autumn (Cream/Rust/Brown)</span>
+              </button>
+            </div>
+
+            <h4 class="serif-text" style="margin-top: 30px;">2. Select Destination Vibe</h4>
+            <div class="vibe-options">
+              <button class="vibe-btn active" onclick="selectVibe('city')">
+                <i data-lucide="building"></i>
+                <span>Metropolitan City</span>
+              </button>
+              <button class="vibe-btn" onclick="selectVibe('beach')">
+                <i data-lucide="palmtree"></i>
+                <span>Tropical Beach</span>
+              </button>
+              <button class="vibe-btn" onclick="selectVibe('mountain')">
+                <i data-lucide="compass"></i>
+                <span>Mountain Adventure</span>
+              </button>
+            </div>
+
+            <button class="btn-generate-wardrobe" onclick="generateCapsuleOutfits()">
+              <i data-lucide="sparkles"></i>
+              <span>Generate Combinations</span>
+            </button>
+          </div>
+
+          <!-- Preview Pane -->
+          <div class="wardrobe-preview-side">
+            <div id="wardrobe-placeholder" class="preview-placeholder">
+              <i data-lucide="shirt" class="placeholder-icon"></i>
+              <h5>Awaiting Selections</h5>
+              <p>Choose your palette and destination, and click generate to build your combinations.</p>
+            </div>
+            
+            <div id="wardrobe-results" class="preview-results hidden">
+              <h4 class="serif-text" id="wardrobe-results-title">Generated Combinations</h4>
+              <div class="outfit-combos-scroll" id="outfit-combos-list">
+                <!-- Dynamically populated in app.js -->
+              </div>
+              <div class="packing-recs-box">
+                <h5><i data-lucide="list-checks"></i> Packing Recommendation</h5>
+                <ul id="packing-recs-list">
+                  <!-- Dynamically populated in app.js -->
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LUGGAGE PACKING CALCULATOR -->
+  <section class="main-section calculator-section bg-sand-soft" id="calculator">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">Smart Estimator</span>
+        <h2 class="section-title serif-text">Luggage Weight &amp; Quantity Calculator</h2>
+        <p class="section-subtitle">Enter your trip duration and climate, and we will estimate the exact quantity of garments to pack.</p>
+      </div>
+
+      <div class="calculator-wrapper">
+        <div class="calculator-grid">
+          <!-- Inputs Form -->
+          <div class="calc-form-side">
+            <h4 class="serif-text">Calculator Settings</h4>
+            <form id="packing-calc-form" onsubmit="event.preventDefault(); calculatePackingQuantities();">
+              
+              <div class="calc-field-group">
+                <label for="calc-days">Trip Duration (Days)</label>
+                <input type="number" id="calc-days" min="1" max="30" value="7" class="calc-input">
+              </div>
+
+              <div class="calc-field-group">
+                <label for="calc-weather">Expected Climate</label>
+                <select id="calc-weather" class="calc-select">
+                  <option value="warm" selected>Warm &amp; Sunny (70°F+ / 21°C+)</option>
+                  <option value="cold">Cool &amp; Wintry (under 60°F / 15°C)</option>
+                  <option value="mixed">Mixed/Variable weather</option>
+                </select>
+              </div>
+
+              <div class="calc-field-group">
+                <label for="calc-bags">Target Luggage Type</label>
+                <select id="calc-bags" class="calc-select">
+                  <option value="carryon">35L Minimalist Carry-on (Max 7kg)</option>
+                  <option value="backpack">28L Micro Backpack (Max 5kg)</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn-calculate">
+                <i data-lucide="calculator"></i>
+                <span>Compute Items</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Outputs Display -->
+          <div class="calc-results-side">
+            <div id="calc-placeholder" class="results-placeholder">
+              <i data-lucide="package-search"></i>
+              <h5>Awaiting Parameters</h5>
+              <p>Configure your trip duration and climate, and click Compute to view quantity limits.</p>
+            </div>
+
+            <div id="calc-results" class="calc-results-output hidden">
+              <h5 class="serif-text">Recommended Packing Blueprint</h5>
+              <div class="calc-results-summary">
+                <div class="summary-chip">Duration: <strong id="calc-summary-duration">7 Days</strong></div>
+                <div class="summary-chip">Climate: <strong id="calc-summary-climate">Warm</strong></div>
+              </div>
+              <div class="calc-results-list" id="calc-results-list">
+                <!-- Javascript builds item cards -->
+              </div>
+              <div class="weight-estimate-box">
+                <span>Estimated Luggage Weight:</span>
+                <strong id="calc-weight-val">5.8 kg</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI TRAVEL STYLIST CHATBOT -->
+  <section class="main-section ai-stylist-section" id="ai-stylist">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">AI Assistant</span>
+        <h2 class="section-title serif-text">Consult Aurelia: AI Travel Stylist</h2>
+        <p class="section-subtitle">Ask Aurelia questions about shoe packing, outfit layouts, liquid limits, or jewelry selection.</p>
+      </div>
+
+      <div class="chatbot-wrapper">
+        <div class="chatbot-inner">
+          <div class="chatbot-header">
+            <div class="bot-avatar"><i data-lucide="sparkles"></i></div>
+            <div class="bot-header-info">
+              <h4 class="serif-text">Aurelia</h4>
+              <div class="bot-status">
+                <span class="status-dot"></span>
+                <span>Active Style Stylist</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat messages area -->
+          <div class="chatbot-messages" id="chat-messages-container">
+            <div class="chat-msg bot">
+              <div class="msg-avatar">AI</div>
+              <div class="msg-bubble">
+                <p>Hello! I am Aurelia, your digital fashion concierge. Ask me styling questions like <strong>"How to pack a silk slip dress?"</strong>, <strong>"Capsule tips for Europe"</strong>, or <strong>"How to style a trench coat?"</strong></p>
+                <span class="time">Just now</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Suggestion Chips -->
+          <div class="chatbot-chips" id="chat-chips-container">
+            <button class="chip-btn" onclick="sendSuggestion('How to pack a silk slip dress?')">Silk Slip Dress</button>
+            <button class="chip-btn" onclick="sendSuggestion('Capsule tips for Europe')">Europe Capsule</button>
+            <button class="chip-btn" onclick="sendSuggestion('How to pack shoes?')">Packing Shoes</button>
+            <button class="chip-btn" onclick="sendSuggestion('Best flight outfit?')">Flight Outfit</button>
+          </div>
+
+          <!-- Input form -->
+          <form class="chatbot-input-form" id="chat-input-form" onsubmit="event.preventDefault(); handleUserMessageSubmit();">
+            <input type="text" id="chat-user-input" placeholder="Type your style query here..." required autocomplete="off">
+            <button type="submit" class="btn-send-message">
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUTFIT INSPIRATION MASONRY PHOTO GALLERY -->
+  <section class="main-section photo-gallery-section bg-sand-soft" id="gallery">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">Lookbook Gallery</span>
+        <h2 class="section-title serif-text">Outfit Inspiration Gallery</h2>
+        <p class="section-subtitle">Real-world examples of travelers rocking minimalist luxury capsules around the globe.</p>
+      </div>
+
+      <!-- Masonry Gallery Grid -->
+      <div class="gallery-masonry" id="gallery-grid">
+        <!-- Gallery cards populated dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Fullscreen Lightbox / Photo Viewer -->
+  <div id="gallery-lightbox" class="lightbox hidden" onclick="closeLightbox()">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+      <img id="lightbox-img" src="" alt="Zoomed Look">
+      <div class="lightbox-caption" id="lightbox-caption">Look info</div>
+    </div>
+  </div>
+
+  <!-- Related Handbooks links / AdSense Footer Banner -->
+  <section class="related-guides-section">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">Read Next</span>
+        <h2 class="section-title serif-text">Related Travel Handbooks</h2>
+      </div>
+      
+      <div class="guides-grid">
+        <!-- Sibling Link 1 -->
+        <a href="../Best Apps for Student Travelers/index.html" class="guide-card-link">
+          <div class="guide-img-box bg-guide-apps">
+            <div class="gradient-overlay-card"></div>
+            <i data-lucide="smartphone" class="guide-card-icon"></i>
+          </div>
+          <div class="guide-card-info">
+            <span class="guide-card-category">Technology</span>
+            <h3>Best Apps for Student Travelers</h3>
+            <p>Master the 21 must-have applications for low-cost, secure transit, accommodation, and currency exchanges.</p>
+          </div>
+        </a>
+        <!-- Sibling Link 2 -->
+        <a href="../Travel Essentials Every Girl Needs/index.html" class="guide-card-link">
+          <div class="guide-img-box bg-guide-essentials">
+            <div class="gradient-overlay-card"></div>
+            <i data-lucide="check-square" class="guide-card-icon"></i>
+          </div>
+          <div class="guide-card-info">
+            <span class="guide-card-category">Packing</span>
+            <h3>Travel Essentials Every Girl Needs</h3>
+            <p>An immersive look at safety devices, TSA beauty kits, and essential gear for solo female explorers.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AdSense Bottom Banner -->
+  <div class="adsense-banner adsense-footer">
+    <div class="adsense-label">Advertisement</div>
+    <div class="adsense-slot">
+      <span>Get the ultimate styling workbook. Subscribe below for our weekly **Minimal Luxury Digest**.</span>
+    </div>
+  </div>
+
+  <!-- Newsletter Signup Section -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box">
+        <h3 class="serif-text">Join the Minimalist Luxury Club</h3>
+        <p>Subscribe to receive curated capsule wardrobe planners, destination style guides, and exclusive thrift-store deal alerts directly to your inbox.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing! Your travel style guide has been sent to your email.'); this.reset();">
+          <input type="email" placeholder="Your premium email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <i data-lucide="sparkles"></i>
+            <span>LUSTRE<span>STYLE</span></span>
+          </a>
+          <p>A premium cinematic fashion and travel lifestyle blog detailing minimalist travel wardrobes, accessory styling, airport outfits, and packing guides.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Chapters</h3>
+          <ul>
+            <li><a href="#chapter-1">Overpacking</a></li>
+            <li><a href="#chapter-2">Capsules</a></li>
+            <li><a href="#chapter-3">Essential List</a></li>
+            <li><a href="#chapter-7">Beauty Kits</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="#" onclick="alert('Demo project for travel fashion guidelines.')">Terms of Use</a></li>
+            <li><a href="#" onclick="alert('Your details are saved in browser local storage only.')">Privacy Policy</a></li>
+            <li><a href="#" onclick="alert('This is a 2026 travel mock blog.')">Cookie Settings</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lustre Style. Designed for modern design-conscious travelers.</p>
+        <div class="footer-socials">
+          <a href="#" title="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" title="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" title="Github"><i data-lucide="github"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- Three.js (3D Graphics Rendering Engine) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- OrbitControls (for mouse rotation of the suitcase model) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- GSAP Core -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger plugin -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <!-- Custom Project Scripts -->
+  <script src="js/three-scene.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
